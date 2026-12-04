@@ -2,7 +2,6 @@
 
 
 <code>
-31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14  13 12 11 10 09 08 
 </code>
 
 ## Okt 2026
@@ -15,7 +14,11 @@ Su Mo Tu We Th Fr Sa
 11 12 13 14 15 16 17  
 18 19 20 21 22 23 24  
 25 26 27 28 29 30 31  
- 
+
+ * Okt
+   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14  13 12 11 10 09 08 
+   * days left
+     
 ### 07.Okt  
 
 Night:  - (seit Tagen/naechten) Schwab. Nachtprogram, wer die Guten sind und die anderen  ...               Wir kaufen bei & gehen zu
@@ -40,6 +43,7 @@ Su Mo Tu We Th Fr Sa
  
 * Sep: 
   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16
+  * days left
     
 ### 15.Sep
 Infotainment: was err nicht weiss irr mir sagt
@@ -180,6 +184,10 @@ Su Mo Tu We Th Fr Sa
 16 17 18 19 20 21 22 
 23 24 25 26 27 28 29
 30 31
+
+* Aug
+  * .
+  * days left
     
 ### 31.Aug
 Dubai schwimmhalle und senatorenschwimmen
@@ -230,6 +238,8 @@ CHARGE NO. :MO'7X567 - doof geograft
 *  no further recordings or notes 
 
 ### Sep/>
+
+<hr/> 
 
 ## Shirts n tries 
 
