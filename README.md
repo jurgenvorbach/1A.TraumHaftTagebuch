@@ -16,13 +16,15 @@ Su Mo Tu We Th Fr Sa
 18 19 20 21 22 23 24  
 25 26 27 28 29 30 31  
  
-* 07.Okt  06 05 04 03 02 01
+### 07.Okt  
+
 Night:  - (seit Tagen/naechten) Schwab. Nachtprogram, wer die Guten sind und die anderen  ...               Wir kaufen bei & gehen zu
 Tage nicht besser: bekannte 3 automarken von Automob.fD, und Schwab. Begleitvolk .. wir Arbeitsplatz
 Nazare gestorben, kenn meinte Orte
 
-### Okt
+06 05 04 03 02 01
 
+### Okt/>
 </code>
 
 ## Sep 2026
@@ -34,24 +36,24 @@ Su Mo Tu We Th Fr Sa
 13 14 15 16 17 18 19
 20 21 22 23 24 25 26
 27 28 29 30
- 
-Sep:
-31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 
 
-* 15.Sep :
+ 
+* Sep: 
+  * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16
+    
+### 15.Sep
 Infotainment: was err nicht weiss irr mir sagt
  On a night like this,... (not my foto) ...
 Calender:  Your not property signed.in.                         (halbschwanger!)
 SturrgarterBersucher&Verlaufer-wegfrager&geldautomat
     kÕ - kommt von kõnnen - stgt könnixstrasse ! Dusel-im-dorf
 
-* 14.Sep 
+### 14.Sep 
 1 putano on batt 
 2Daimler putanas die Kahn von d. Karre nicht trennen koennen,, odmA
 RTL von der..F1 
 
-
-* 13.Sep So 
+### 13.Sep So 
 Matin: What's gone over night .. s illy
 
    Mailgooglecom :   
@@ -67,10 +69,10 @@ Daimlerfahrer in falschen Vorfuehrwagen, DUCATI zum lust verloren
 Profi-fortgrafen-vorfuehr-amateure-nie-wieder-besser-nicht-mehr-cam @Apple.foto.xx ::## Por no gucker lieben videos
 Bewegtbilder?: ... porNo. leibhabereien !
 
-* 12.Sep
+### 12.Sep
 2 wochen ohne bezahlung !
 
-* 11.Sep  Es brachte der gestrige Tag:
+### 11.Sep  Es brachte der gestrige Tag:
 * local painter & artist: (me dit)
 a) Schwer zu ertragen das gesindel in den strassen, sagte der maler
 
@@ -78,7 +80,7 @@ b) Nur gesindel in den strassen ich kann das nicht mehr ertragen .. ich bin nach
 
 * remark : What's gone over night .. s illy
 
-* 12.Sep
+### 12.Sep
 Night:  - if Jenner & KISS  -- wood  yo? .. wood war stone(s/d)
 Nur Queen wanted last night b4 / 5yrs younger said Angus
 Day:     - lass kommen : said the bitch 
@@ -87,10 +89,10 @@ What you f web you b shit ?
 YT: Coconut rootz // .. https://m.youtube.com/watch?v=ImXSLGbJPeM
  :: Beck R. Stellte in munchen Erna's koffer ab
 
-* 11.Sep
+### 11.Sep
 Ist heute den gamzen tg
 
-* 10.Sep
+### 10.Sep
 Night:  -  naechte wie dt fernsehen, zum vergeseen
 Day:     -  no cc 4 - im no play store - lifeTIme& warran-TItion von Sport war
 
@@ -105,31 +107,29 @@ als Taunus noch beliebt und Capri: Definition von Sport war
 ( 
 Amalfi ist era-ri )
 
-* 09.Sep slightly rain expected
+### 09.Sep slightly rain expected
 Liebesbande mit Ortskenntnis, liebt was ich Liebe, 
  STIHL twas nicht ...
 Night:  -2knifes 15₹, don't know the girl to buy from, room/booking
 Day:     -tonnenweise!
 ....
 
-
-* 08.Sep
+### 08.Sep
 Night:  - Penns!ero:  RS gehaltvoll S/M ..
 Day:     - later Bora um nicht rum  hippie ay
    Sollte money-for-wallpaper !
 
-* 07.Sep
+### 07.Sep
 Night:  - again .. von G-Sindelfingen & piss walis(e) notebook
 Day:     - Play Store : timed out (g-launcher) .. duck: address not found
  Problems ... Android .. not working .. quickstep ... Gps test ..
 
-
-* 06.Sep ====== ========= ========= ========= ========= ======== So
+### 06.Sep ====== ========= ========= ========= ========= ======== So
 Late night show-up zedes
 Night:  - remarkably none/b
 Day:     -
 
-* 05.Sep Sa 
+### 05.Sep Sa 
 So wa swie ihr himmelreich komme
 (IBM) und dann sowas wie doch Night:  -
 Day:     -nicht so Ganz, job etc .. Kohn war UBM
@@ -137,7 +137,7 @@ Download failed update failed
 N1 stop requested@ Hermes/pre ... Irre waffen gegen sie richtten
 -Droid: your apps are up to date ! 1st time
 
-* 04.Sep
+### 04.Sep
 Schwaben = as hole("worldwide") .. // mucro battle shups
 they = new Me("municipal")
 Guardian.valuse("Jardin")
@@ -145,62 +145,76 @@ Guardian.valuse("Jardin")
 Web so fix wie daimlix
 
 
-* 03.Sep
+### 03.Sep
 Night: "Soll ich deine whg verkaufen, dann hast du Geld": on a tombstone 
  .
 Google running out of maps
 Schwabengott klettpassage
 Day: that's why !
 
-
-* 02.Sep Di
+### 02.Sep Di
 Fusseegmaehen statt intelligenztest, Putin statt Merkel - kleines maedchen
 Fuhrer mit selbstmord,feigheit vor Dem feinde & verbrannt !
 So sehn ... aus
 Day: FLASCHEN !!!
 
-* 01.Sep ====== ========= ========= ========= ========= ========= 
+### 01.Sep 
+
+* ====== ========= ========= ========= ========= ========= 
+
 Und ich erSchraK :" schwaebischer parkplatz?" 
 Parken wie die Weltmeister!
 Kam mir vor wie schwaebische parken , >> :" privat far I Daimler"
 
-### Sep
+### Sep/>
 </code>
 
 ## Aug 2026
 
 <code>
-* 31.Aug
+    August 2026
+Su Mo Tu We Th Fr Sa
+                   1
+ 2  3  4  5  6  7  8
+ 9 10 11 12 13 14 15
+16 17 18 19 20 21 22 
+23 24 25 26 27 28 29
+30 31
+    
+### 31.Aug
 Dubai schwimmhalle und senatorenschwimmen
 
-* 30.Aug
+### 30.Aug
 / Daimler NAZISchwaben gezwungenermassen
 -
  2 downloads auf Android anschliessend verschwunden, kali & bergbau
 >> "Es sah aus wie Daimlers arbeitsplatz" 
 ...    Schwaben lieben & Mull /
 
-* 29.Aug Sa ...  
+### 29.Aug Sa
 Wem mengele nachts erscheint: warum fahren sie keinen Mercedes - wegen Daimlers mengeleliste +
 Jack & rust'le , jack & p/ytong , jack& kot.lin , jack++, jack'o-sufft
 Jack&Download, Jack&Android, Jack&PC F!TNESSsaufen! 
 
-* 28.Aug  27 26 25 24
+### 28.Aug 
+
+27 26 25 24
 3x Regen  .. 00:00 .. 3:00 5:00  shuts zum trauenmen 
 
-* 23.Aug
+### 23.Aug
+
 0711Musik :: 101.3 102.3 103.2 107.7 was ausserirdische schon immer wissen wollten 
 
-* 22.Aug Sa
+### 22.Aug Sa
 Night:  0815 I'm Naechten nichts Neues ,,Python&Jack, Daniels . fuckIT.
   Futsal ohne Halle leipyig, Mist auf dem kein Hahn kræht
 Day: by day by day : Hooters
 
-* 21.Aug
+### 21.Aug
 STYLO disparu/ghosted 
 chic-à-go'er ::  pret a porter 
 
-* 20.Aug
+### 20.Aug
 Schwaben brauchen fuehrung : "für uns"
 Disconnected from Stuttgart  // apps replaced by honezPods
 Stuttgart tiktokt anders - KFS
@@ -211,10 +225,11 @@ Bistrot du port ..170-190m. .. tp caisses // someone asked me yday
 CHARGE NO. :MO'7X567 - doof geograft 
  ..SGarter  personalfragen
 
-* 19 -
+### 19 -
 
-* no further recordings or notes 
+*  no further recordings or notes 
 
+### Sep/>
 
 ## Shirts n tries 
 
