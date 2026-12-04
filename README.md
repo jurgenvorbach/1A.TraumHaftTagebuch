@@ -233,11 +233,12 @@ Bistrot du port ..170-190m. .. tp caisses // someone asked me yday
 CHARGE NO. :MO'7X567 - doof geograft 
  ..SGarter  personalfragen
 
-### 19 -
+### 19.Aug
 
+ 17 16 15 14 13 12 11 10 9. 8. 7. 6. 5. 4. 3. 2. 1
 *  no further recordings or notes 
 
-### Sep/>
+### Aug/>
 
 <hr/> 
 
