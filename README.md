@@ -4,7 +4,7 @@
 <code>
 </code>
 
-## DEC 2026
+## Dec 2026
 
 <code>
     December 2026      
@@ -14,7 +14,6 @@ Su Mo Tu We Th Fr Sa
 13 14 15 16 17 18 19
 20 21 22 23 24 25 26
 27 28 29 30 31
-
 </code>
 
 * 🤔locked into WiFi, but no connection to GitHub 🤥
@@ -32,8 +31,11 @@ Su Mo Tu We Th Fr Sa
   </td> <td> 
    <img alt="" src="000.images/IMG_7432.jpeg" />
   </td> </tr>
- 
 </table>  
+
+ * Dec
+   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14  13 12 11 10 09 08 
+   * days left
 
 ## Nov 2026
 
@@ -45,8 +47,12 @@ Su Mo Tu We Th Fr Sa
 15 16 17 18 19 20 21
 22 23 24 25 26 27 28
 29 30
-
 </code>
+
+
+ * Nov ( no recordings anymore, paused)
+   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14  13 12 11 10 09 08 
+   * days left
 
 ## Oct 2026
 
@@ -67,9 +73,9 @@ Su Mo Tu We Th Fr Sa
 
 * Night:  - (seit Tagen/naechten) Schwab. Nachtprogram, wer die Guten sind und die anderen  ...               Wir kaufen bei & gehen zu
 * Tage nicht besser: bekannte 3 automarken von Automob.fD, und Schwab. Begleitvolk .. wir Arbeitsplatz
-Nazare gestorben, kenn meinte Orte
+* Nazare gestorben, kenn meinte Orte
 
-06 05 04 03 02 01
+* 06 05 04 03 02 01
 
 ### Okt/>
 </code>
@@ -100,12 +106,12 @@ Su Mo Tu We Th Fr Sa
 
 ### 14.Sep 
 
-1 putano on batt 
-2Daimler putanas die Kahn von d. Karre nicht trennen koennen,, odmA
+* 1 putano on batt 
+* 2Daimler putanas die Kahn von d. Karre nicht trennen koennen,, odmA
 RTL von der..F1 
 
 ### 13.Sep So 
-Matin: What's gone over night .. s illy
+*Matin: What's gone over night .. s illy
 
    Mailgooglecom :   
    Webpage not available
@@ -116,72 +122,72 @@ Matin: What's gone over night .. s illy
                      
    TRY AGAIN
 
-Daimlerfahrer in falschen Vorfuehrwagen, DUCATI zum lust verloren
+* Daimlerfahrer in falschen Vorfuehrwagen, DUCATI zum lust verloren
 Profi-fortgrafen-vorfuehr-amateure-nie-wieder-besser-nicht-mehr-cam @Apple.foto.xx ::## Por no gucker lieben videos
 Bewegtbilder?: ... porNo. leibhabereien !
 
 ### 12.Sep
-2 wochen ohne bezahlung !
+* 2 wochen ohne bezahlung !
 
 ### 11.Sep  Es brachte der gestrige Tag:
 * local painter & artist: (me dit)
-a) Schwer zu ertragen das gesindel in den strassen, sagte der maler
+  * a) Schwer zu ertragen das gesindel in den strassen, sagte der maler
 
-b) Nur gesindel in den strassen ich kann das nicht mehr ertragen .. ich bin nach ST gekommen weil...
+  * b) Nur gesindel in den strassen ich kann das nicht mehr ertragen .. ich bin nach ST gekommen weil...
 
 * remark : What's gone over night .. s illy
 
 ### 12.Sep
-Night:  - if Jenner & KISS  -- wood  yo? .. wood war stone(s/d)
+* Night:  - if Jenner & KISS  -- wood  yo? .. wood war stone(s/d)
 Nur Queen wanted last night b4 / 5yrs younger said Angus
-Day:     - lass kommen : said the bitch 
+* Day:     - lass kommen : said the bitch 
  :: B -schiSS-inN? Wenn's ubers Ural nicht geht -  word ist auch so (bildet)
 What you f web you b shit ? 
 YT: Coconut rootz // .. https://m.youtube.com/watch?v=ImXSLGbJPeM
  :: Beck R. Stellte in munchen Erna's koffer ab
 
 ### 11.Sep
-Ist heute den gamzen tg
+* Ist heute den gamzen tg
 
 ### 10.Sep
-Night:  -  naechte wie dt fernsehen, zum vergeseen
-Day:     -  no cc 4 - im no play store - lifeTIme& warran-TItion von Sport war
+* Night:  -  naechte wie dt fernsehen, zum vergeseen
+* Day:     -  no cc 4 - im no play store - lifeTIme& warran-TItion von Sport war
 
 * Amalfi ist Ferrari
 
-Wo abends noch Frisch gegossen
+* Wo abends noch Frisch gegossen
 Wo die sekretaratIn rundfraegt wer das urinalzum schuesselerfolg benotigt ist ist ist ist es sturrr  - scatman S.
 
-nur FORD, Weiss autos richtig zu beschriften
+* nur FORD, Weiss autos richtig zu beschriften
 als Taunus noch beliebt und Capri: Definition von Sport war
 'Kos-is-worth' it titelte
-( 
-Amalfi ist era-ri )
+
+* * ( Amalfi ist era-ri )
 
 ### 09.Sep slightly rain expected
-Liebesbande mit Ortskenntnis, liebt was ich Liebe, 
+* Liebesbande mit Ortskenntnis, liebt was ich Liebe, 
  STIHL twas nicht ...
-Night:  -2knifes 15₹, don't know the girl to buy from, room/booking
-Day:     -tonnenweise!
+* Night:  -2knifes 15₹, don't know the girl to buy from, room/booking
+* Day:     -tonnenweise!
 ....
 
 ### 08.Sep
-Night:  - Penns!ero:  RS gehaltvoll S/M ..
-Day:     - later Bora um nicht rum  hippie ay
+* Night:  - Penns!ero:  RS gehaltvoll S/M ..
+* Day:     - later Bora um nicht rum  hippie ay
    Sollte money-for-wallpaper !
 
 ### 07.Sep
-Night:  - again .. von G-Sindelfingen & piss walis(e) notebook
-Day:     - Play Store : timed out (g-launcher) .. duck: address not found
+* Night:  - again .. von G-Sindelfingen & piss walis(e) notebook
+* Day:     - Play Store : timed out (g-launcher) .. duck: address not found
  Problems ... Android .. not working .. quickstep ... Gps test ..
 
 ### 06.Sep ====== ========= ========= ========= ========= ======== So
-Late night show-up zedes
-Night:  - remarkably none/b
-Day:     -
+* Late night show-up zedes
+* Night:  - remarkably none/b
+* Day:     -
 
 ### 05.Sep Sa 
-So wa swie ihr himmelreich komme
+* So wa swie ihr himmelreich komme
 (IBM) und dann sowas wie doch Night:  -
 Day:     -nicht so Ganz, job etc .. Kohn war UBM
 Download failed update failed
@@ -189,25 +195,25 @@ N1 stop requested@ Hermes/pre ... Irre waffen gegen sie richtten
 -Droid: your apps are up to date ! 1st time
 
 ### 04.Sep
-Schwaben = as hole("worldwide") .. // mucro battle shups
-they = new Me("municipal")
-Guardian.valuse("Jardin")
+* Schwaben = as hole("worldwide") .. // mucro battle shups
+* they = new Me("municipal")
+* Guardian.values("Jardin")
 -
 Web so fix wie daimlix
 
 
 ### 03.Sep
-Night: "Soll ich deine whg verkaufen, dann hast du Geld": on a tombstone 
+* Night: "Soll ich deine whg verkaufen, dann hast du Geld": on a tombstone 
  .
-Google running out of maps
-Schwabengott klettpassage
-Day: that's why !
+* Google running out of maps
+  * Schwabengott klettpassage
+* Day: that's why !
 
 ### 02.Sep Di
-Fusseegmaehen statt intelligenztest, Putin statt Merkel - kleines maedchen
+* Fusseegmaehen statt intelligenztest, Putin statt Merkel - kleines maedchen
 Fuhrer mit selbstmord,feigheit vor Dem feinde & verbrannt !
 So sehn ... aus
-Day: FLASCHEN !!!
+* Day: FLASCHEN !!!
 
 ### 01.Sep 
 
@@ -237,17 +243,17 @@ Su Mo Tu We Th Fr Sa
   * days left
     
 ### 31.Aug
-Dubai schwimmhalle und senatorenschwimmen
+* Dubai schwimmhalle und senatorenschwimmen
 
 ### 30.Aug
-/ Daimler NAZISchwaben gezwungenermassen
+* / Daimler NAZISchwaben gezwungenermassen
 -
- 2 downloads auf Android anschliessend verschwunden, kali & bergbau
+* * 2 downloads auf Android anschliessend verschwunden, kali & bergbau
 >> "Es sah aus wie Daimlers arbeitsplatz" 
 ...    Schwaben lieben & Mull /
 
 ### 29.Aug Sa
-Wem mengele nachts erscheint: warum fahren sie keinen Mercedes - wegen Daimlers mengeleliste +
+* Wem mengele nachts erscheint: warum fahren sie keinen Mercedes - wegen Daimlers mengeleliste +
 Jack & rust'le , jack & p/ytong , jack& kot.lin , jack++, jack'o-sufft
 Jack&Download, Jack&Android, Jack&PC F!TNESSsaufen! 
 
