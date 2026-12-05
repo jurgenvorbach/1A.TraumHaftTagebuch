@@ -17,6 +17,22 @@ Su Mo Tu We Th Fr Sa
 
 </code>
 
+
+<table><tr width="100%">
+  <td>
+   <img alt="" src="000.images/it/IMG_6982.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/it/IMG_6983.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/it/IMG_6984.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/it/IMG_6985.jpeg" />
+  </td> <td> 
+   <img alt="" src="000.images/it/IMG_6986.jpeg" />
+  </td> </tr>
+ 
+</table>  
+
 ## Nov 2026
 
 <code>
@@ -271,7 +287,24 @@ CHARGE NO. :MO'7X567 - doof geograft
 
 <hr/> 
 
-## Shirts n tries 
+<table><tr width="100%">
+  <td>
+   <img alt="" src="000.images/it/IMG_6982.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/it/IMG_6983.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/it/IMG_6984.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/it/IMG_6985.jpeg" />
+  </td> <td> 
+   <img alt="Monaco" src="../1.curriculum.vitae/000.images/it/IMG_6986.jpeg" />
+  </td> </tr>
+ 
+</table>  
+
+
+
+## Shirts ‘n D-signs
 
 --
       IBM .. kannicht
