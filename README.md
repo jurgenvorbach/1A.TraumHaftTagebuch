@@ -17,18 +17,20 @@ Su Mo Tu We Th Fr Sa
 
 </code>
 
-
+* 🤔locked into WiFi, but no connection to GitHub 🤥
 <table><tr width="100%">
   <td>
-   <img alt="" src="000.images/it/IMG_6982.jpeg" />
+   <img alt="" src="000.images/IMG_7425.jpeg" />
   </td> <td>
-   <img alt="" src="000.images/it/IMG_6983.jpeg" />
+   <img alt="" src="000.images/IMG_7426.jpeg" />
   </td> <td>
-   <img alt="" src="000.images/it/IMG_6984.jpeg" />
+   <img alt="" src="000.images/IMG_7428.jpeg" />
   </td> <td>
-   <img alt="" src="000.images/it/IMG_6985.jpeg" />
+   <img alt="" src="000.images/IMG_7429.jpeg" />
   </td> <td> 
-   <img alt="" src="000.images/it/IMG_6986.jpeg" />
+   <img alt="" src="000.images/IMG_7431.jpeg" />
+  </td> <td> 
+   <img alt="" src="000.images/IMG_7432.jpeg" />
   </td> </tr>
  
 </table>  
@@ -289,13 +291,13 @@ CHARGE NO. :MO'7X567 - doof geograft
 
 <table><tr width="100%">
   <td>
-   <img alt="" src="000.images/it/IMG_6982.jpeg" />
+   <img alt="" src="../1.curriculum.vitae/000.images/it/IMG_6982.jpeg" />
   </td> <td>
-   <img alt="" src="000.images/it/IMG_6983.jpeg" />
+   <img alt="" src="../1.curriculum.vitae/000.images/it/IMG_6983.jpeg" />
   </td> <td>
-   <img alt="" src="000.images/it/IMG_6984.jpeg" />
+   <img alt="" src="../1.curriculum.vitae/000.images/it/IMG_6984.jpeg" />
   </td> <td>
-   <img alt="" src="000.images/it/IMG_6985.jpeg" />
+   <img alt="" src="../1.curriculum.vitae/000.images/it/IMG_6985.jpeg" />
   </td> <td> 
    <img alt="Monaco" src="../1.curriculum.vitae/000.images/it/IMG_6986.jpeg" />
   </td> </tr>
