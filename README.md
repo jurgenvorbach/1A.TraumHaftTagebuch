@@ -4,7 +4,33 @@
 <code>
 </code>
 
-## Okt 2026
+## DEC 2026
+
+<code>
+    December 2026      
+Su Mo Tu We Th Fr Sa
+       1  2  3  4  5
+ 6  7  8  9 10 11 12
+13 14 15 16 17 18 19
+20 21 22 23 24 25 26
+27 28 29 30 31
+
+</code>
+
+## Nov 2026
+
+<code>
+    November 2026      
+Su Mo Tu We Th Fr Sa
+ 1  2  3  4  5  6  7
+ 8  9 10 11 12 13 14
+15 16 17 18 19 20 21
+22 23 24 25 26 27 28
+29 30
+
+</code>
+
+## Oct 2026
 
 <code>
     October 2026      
@@ -21,8 +47,8 @@ Su Mo Tu We Th Fr Sa
      
 ### 07.Okt  
 
-Night:  - (seit Tagen/naechten) Schwab. Nachtprogram, wer die Guten sind und die anderen  ...               Wir kaufen bei & gehen zu
-Tage nicht besser: bekannte 3 automarken von Automob.fD, und Schwab. Begleitvolk .. wir Arbeitsplatz
+* Night:  - (seit Tagen/naechten) Schwab. Nachtprogram, wer die Guten sind und die anderen  ...               Wir kaufen bei & gehen zu
+* Tage nicht besser: bekannte 3 automarken von Automob.fD, und Schwab. Begleitvolk .. wir Arbeitsplatz
 Nazare gestorben, kenn meinte Orte
 
 06 05 04 03 02 01
@@ -46,13 +72,16 @@ Su Mo Tu We Th Fr Sa
   * days left
     
 ### 15.Sep
-Infotainment: was err nicht weiss irr mir sagt
+
+
+* Infotainment: was err nicht weiss irr mir sagt
  On a night like this,... (not my foto) ...
-Calender:  Your not property signed.in.                         (halbschwanger!)
-SturrgarterBersucher&Verlaufer-wegfrager&geldautomat
+* Calender:  Your not property signed.in.                         (halbschwanger!)
+* SturrgarterBersucher&Verlaufer-wegfrager&geldautomat
     kÕ - kommt von kõnnen - stgt könnixstrasse ! Dusel-im-dorf
 
 ### 14.Sep 
+
 1 putano on batt 
 2Daimler putanas die Kahn von d. Karre nicht trennen koennen,, odmA
 RTL von der..F1 
