@@ -17,6 +17,11 @@ Su Mo Tu We Th Fr Sa
 </code>
 
 * 🤔locked into WiFi, but no connection to GitHub 🤥
+
+ * Dec
+   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14  13 12 11 10 09 08 07 06 05
+    
+* 04 Dez 2026
 <table><tr width="100%">
   <td>
    <img alt="" src="000.images/IMG_7425.jpeg" />
@@ -34,8 +39,8 @@ Su Mo Tu We Th Fr Sa
 </table>  
 
  * Dec
-   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14  13 12 11 10 09 08 
-   * days left
+   * 03 02 01
+     
 
 ## Nov 2026
 
@@ -64,6 +69,8 @@ Su Mo Tu We Th Fr Sa
 11 12 13 14 15 16 17  
 18 19 20 21 22 23 24  
 25 26 27 28 29 30 31  
+</code>
+
 
  * Okt
    * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14  13 12 11 10 09 08 
@@ -78,7 +85,7 @@ Su Mo Tu We Th Fr Sa
 * 06 05 04 03 02 01
 
 ### Okt/>
-</code>
+
 
 ## Sep 2026
 <code>
@@ -89,7 +96,7 @@ Su Mo Tu We Th Fr Sa
 13 14 15 16 17 18 19
 20 21 22 23 24 25 26
 27 28 29 30
-
+</code>
  
 * Sep: 
   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16
@@ -224,7 +231,6 @@ Parken wie die Weltmeister!
 Kam mir vor wie schwaebische parken , >> :" privat far I Daimler"
 
 ### Sep/>
-</code>
 
 ## Aug 2026
 
@@ -237,6 +243,7 @@ Su Mo Tu We Th Fr Sa
 16 17 18 19 20 21 22 
 23 24 25 26 27 28 29
 30 31
+</code>
 
 * Aug
   * .
@@ -291,6 +298,11 @@ CHARGE NO. :MO'7X567 - doof geograft
  17 16 15 14 13 12 11 10 9. 8. 7. 6. 5. 4. 3. 2. 1
 *  no further recordings or notes 
 
+### 05.Aug
+
+* Quai Epi: Android.Reelme 
+
+
 ### Aug/>
 
 <hr/> 
@@ -310,6 +322,14 @@ CHARGE NO. :MO'7X567 - doof geograft
  
 </table>  
 
+# 2025
+
+# 2024
+
+# 2023
+* plage canoubier 26.3.
+
+# early days 
 
 
 ## Shirts ‘n D-signs
