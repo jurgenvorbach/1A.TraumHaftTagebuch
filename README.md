@@ -24,6 +24,30 @@ Su Mo Tu We Th Fr Sa
 
 * 06.Dez 2026 .. 05
   * Picturegraf on.the.way
+  * 
+
+<table>                                                                  
+<tr>                                                                     
+<td>                                                                     
+<img src="./000.images/IMG_nnnn-compressed.jpeg" alt="image"/>           
+</td><td>                                                                
+<img src="./000.images/IMG_nnnn-compressed.jpeg" alt="image"/>           
+</td><td>                                                                
+<img src="./000.images/IMG_nnnn-compressed.jpeg" alt="image"/>           
+</td><td>                                                                
+<img src="./000.images/IMG_nnnn-compressed.jpeg" alt="image"/>           
+</td><td>                                                                
+<img src="./000.images/IMG_nnnn-compressed.jpeg" alt="image"/>           
+</td><td>                                                                
+<img src="./000.images/IMG_nnnn-compressed.jpeg" alt="image"/>           
+</td><td>                                                                
+<img src="./000.images/IMG_nnnn-compressed.jpeg" alt="image"/>           
+</td><td>                                                                
+<img src="./000.images/IMG_nnnn-compressed.jpeg" alt="image"/>           
+</td>                                                                    
+</tr>                                                                    
+</table>
+
     
 * 04 Dez 2026
 <table><tr width="100%">
