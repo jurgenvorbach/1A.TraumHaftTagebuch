@@ -19,7 +19,11 @@ Su Mo Tu We Th Fr Sa
 * 🤔locked into WiFi, but no connection to GitHub 🤥
 
  * Dec
-   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14  13 12 11 10 09 08 07 06 05
+   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14  13 12 11 10 09 08 07
+   *
+
+* 06.Dez 2026 .. 05
+  * Picturegraf on.the.way
     
 * 04 Dez 2026
 <table><tr width="100%">
