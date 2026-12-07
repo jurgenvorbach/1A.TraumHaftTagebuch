@@ -25,7 +25,7 @@ Su Mo Tu We Th Fr Sa   .
    * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14 13 12 11 10 09 08
    *
 
-* 07. Dez 2026
+* 07.Dez 2026
   * traumhaft, übertrifft alles : back-in-D‘r
 
 * 06.Dez 2026 .. 05
