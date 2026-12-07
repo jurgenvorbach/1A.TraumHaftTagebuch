@@ -1,6 +1,6 @@
 # 1A.TraumHaftTagebuch
 
-## .
+## . wenn N@ZiKirche gründen würde sie Ziontology heißen ?
 
 ### .. Leben mit Schwaben ist Blue Screen Life 
 
