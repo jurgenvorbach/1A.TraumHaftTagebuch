@@ -55,7 +55,7 @@ Su Mo Tu We Th Fr Sa   .
 * 07.Dez 2026
   * traumhaft, übertrifft alles : back-in-D‘r
 
-* 06.Dez 2026 .. 05
+* 06.Dez 2026
   * Picturegraf on.the.way
  
     
@@ -159,6 +159,7 @@ Su Mo Tu We Th Fr Sa   .
 </tr>                                                                    
 </table>
 
+* 05
     
 * 04 Dez 2026
 <table><tr width="100%">
