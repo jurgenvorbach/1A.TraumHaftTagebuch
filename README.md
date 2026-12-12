@@ -1,10 +1,10 @@
 # 1A.TraumHaftTagebuch
 
-## . wenn N@ZiKirche gründen würde sie Ziontology heißen ?
-* Lieu: Heilbronner Straße 67 & 69, Stuttgart, 70191, Baden-Württemberg
+## . wenn N@ZiKirche gründen würde diese Ziontology heißen ?
+* _Lieu: Heilbronner Straße 67 & 69, Stuttgart, 70191, Baden-Württemberg
 Téléphone: 0711 242536
 Ort: Stuttgart
-PLZ: 70,2K
+PLZ: 70200_
 
 ### .. Leben mit Schwaben ist Blue Screen Life und Nokia White Screen 
 
@@ -269,13 +269,13 @@ Su Mo Tu We Th Fr Sa   .
 ## Oct 2026
 
 <code>
-    October 2026      
-Su Mo Tu We Th Fr Sa  
-             1  2  3  
- 4  5  6  7  8  9 10  
-11 12 13 14 15 16 17  
-18 19 20 21 22 23 24  
-25 26 27 28 29 30 31  
+    October 2026      .
+Su Mo Tu We Th Fr Sa  . 
+             1  2  3  .
+ 4  5  6  7  8  9 10  . 
+11 12 13 14 15 16 17  .
+18 19 20 21 22 23 24  .
+25 26 27 28 29 30 31  . 
 </code>
 
 
@@ -296,13 +296,13 @@ Su Mo Tu We Th Fr Sa
 
 ## Sep 2026
 <code>
-   September 2026       
-Su Mo Tu We Th Fr Sa 
-       1  2  3  4  5
- 6  7  8  9 10 11 12
-13 14 15 16 17 18 19
-20 21 22 23 24 25 26
-27 28 29 30
+   September 2026     .     
+Su Mo Tu We Th Fr Sa  .
+       1  2  3  4  5  .
+ 6  7  8  9 10 11 12  .
+13 14 15 16 17 18 19  .
+20 21 22 23 24 25 26  .
+27 28 29 30           .
 </code>
  
 * Sep: 
@@ -442,14 +442,14 @@ Kam mir vor wie schwaebische parken , >> :" privat far I Daimler"
 ## Aug 2026
 
 <code>
-    August 2026
-Su Mo Tu We Th Fr Sa
-                   1
- 2  3  4  5  6  7  8
- 9 10 11 12 13 14 15
-16 17 18 19 20 21 22 
-23 24 25 26 27 28 29
-30 31
+    August 2026       .
+Su Mo Tu We Th Fr Sa  .
+                   1  .
+ 2  3  4  5  6  7  8  .
+ 9 10 11 12 13 14 15  .
+16 17 18 19 20 21 22  .
+23 24 25 26 27 28 29  .
+30 31                 .
 </code>
 
 * Aug
