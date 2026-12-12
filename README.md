@@ -36,7 +36,7 @@ Su Mo Tu We Th Fr Sa   .
 </td><td>
 <img src="000.images/2026Dez12/IMG_8200.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez12/IMG_8201.jpeg" alt="image"/>
+<img src="000.images/2026Dez12/IMG_8202.jpeg" alt="image"/>
 </td><td>
 <img src="000.images/2026Dez12/IMG_8203.jpeg" alt="image"/>
 </td><td>
@@ -44,21 +44,17 @@ Su Mo Tu We Th Fr Sa   .
 </td><td>
 <img src="000.images/2026Dez12/IMG_8205.jpeg" alt="image"/>
 </td>
-</tr><tr>
+ </tr><tr>   
 <td>
-<img src="000.images/2026Dez12/IMG_8206.jpeg" alt="image"/>
-</td><td>
 <img src="000.images/2026Dez12/IMG_8207.jpeg" alt="image"/>
 </td><td>
 <img src="000.images/2026Dez12/IMG_8208.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez12/IMG_8209.jpeg" alt="image"/>
+<img src="000.images/2026Dez12/IMG_8209.jpeg“ alt="image"/>
 </td><td>
-<img src="000.images/2026Dez12/IMG_8210.jpeg“ alt="image"/>
+<img src="000.images/2026Dez12/IMG_8210.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez12/IMG_8211.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/2026Dez12/IMG_8212.webp" alt="image"/>
+<img src="000.images/2026Dez12/IMG_8211.webp" alt="image"/>
 </td>
 </tr>
 </table>
