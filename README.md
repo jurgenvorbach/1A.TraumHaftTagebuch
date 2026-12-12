@@ -2,7 +2,7 @@
 
 ## . wenn N@ZiKirche gründen würde sie Ziontology heißen ?
 
-### .. Leben mit Schwaben ist Blue Screen Life 
+### .. Leben mit Schwaben ist Blue Screen Life und Nokia White Screen 
 
 <code>
 </code>
@@ -54,7 +54,7 @@ Su Mo Tu We Th Fr Sa   .
 </td><td>
 <img src="000.images/2026Dez12/IMG_8210.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez12/IMG_8211.webp" alt="image"/>
+<img src="000.images/2026Dez12/IMG_8211.jpeg" alt="image"/>
 </td>
 </tr>
 </table>
