@@ -1,11 +1,40 @@
 # 1A.TraumHaftTagebuch
 
 ## . wenn N@ZiKirche gründen würde sie Ziontology heißen ?
+* Lieu: Heilbronner Straße 67 & 69, Stuttgart, 70191, Baden-Württemberg
+Téléphone: 0711 242536
+Ort: Stuttgart
+PLZ: 70,2K
 
 ### .. Leben mit Schwaben ist Blue Screen Life und Nokia White Screen 
 
 <code>
 </code>
+
+
+<table>
+    <thead>band of brothers </thead>
+<tr><td>
+<img src="000.images/IMG_8249.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/IMG_8250.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/IMG_8251.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/IMG_8252.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/IMG_8253.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/IMG_8254.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/IMG_8255.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/IMG_8256.jpeg" alt="image"/>
+</td></tr>
+    <tfood>    </tfood>
+</table>
+
+
 
 ## Dec 2026
 
