@@ -25,45 +25,49 @@ Su Mo Tu We Th Fr Sa   .
    * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14 13
    *
 * 12.Dez
-* * _“wir sind Papst“_, o.s.ä 
+* * _“wir sind Papst“_, o.s.ä .. sind wieder wer, gute alte Zeiten (🙃)
 
 <table>
 <tr>
 <td>
-<img src="000.images/2026Dez12/IMG_8212.jpeg" alt="image"/>
+<img src="000.images/2026Dez12/IMG_8212.webp" alt="image"/>
 </td><td>
-<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+<img src="000.images/2026Dez12/IMG_8199.jpeg" alt="image"/>
 </td><td>
-<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+<img src="000.images/2026Dez12/IMG_8200.jpeg" alt="image"/>
 </td><td>
-<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+<img src="000.images/2026Dez12/IMG_8201.jpeg" alt="image"/>
 </td><td>
-<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+<img src="000.images/2026Dez12/IMG_8203.jpeg" alt="image"/>
 </td><td>
-<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+<img src="000.images/2026Dez12/IMG_8204.jpeg" alt="image"/>
 </td><td>
-<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
-</td><td>
-<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+<img src="000.images/2026Dez12/IMG_8205.jpeg" alt="image"/>
 </td>
 </tr><tr>
 <td>
-<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+<img src="000.images/2026Dez12/IMG_8206.jpeg" alt="image"/>
+</td>
+
+<td>
+<img src="000.images/2026Dez12/IMG_8207.jpeg" alt="image"/>
 </td><td>
-<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+<img src="000.images/2026Dez12/IMG_8208.jpeg" alt="image"/>
 </td><td>
-<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+<img src="000.images/2026Dez12/IMG_8209.jpeg" alt="image"/>
 </td><td>
-<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+<img src="000.images/2026Dez12/IMG_8210.jpeg“ alt="image"/>
 </td><td>
-<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+<img src="000.images/2026Dez12/IMG_8211.jpeg" alt="image"/>
 </td><td>
-<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+<img src="000.images/2026Dez12/IMG_8212.webp" alt="image"/>
 </td><td>
+    <!--
 <img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
 </td><td>
 <img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
 </td>
+     --!>
 </tr>
 </table>
 
