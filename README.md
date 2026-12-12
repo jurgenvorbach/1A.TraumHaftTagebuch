@@ -22,8 +22,54 @@ Su Mo Tu We Th Fr Sa   .
 * 🤔locked into WiFi, but no connection to GitHub 🤥
 
  * Dec
-   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14 13 12 11 10
+   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14 13
    *
+* 12.Dez
+* * _“wir sind Papst“_, o.s.ä 
+
+<table>
+<tr>
+<td>
+<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+</td>
+</tr><tr>
+<td>
+<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+</td><td>
+<img src="0.img/IMG_nnnn-compressed.jpeg" alt="image"/>
+</td>
+</tr>
+</table>
+
+ 
+ *11 10
+
 
 * 09.Dez 2026
 
