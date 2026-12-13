@@ -59,3 +59,26 @@
     <tfood> . . . C r y me a r i v e r  & doyoudoo just seadoo </tfood>
 </table>
 
+<table>
+    <thead>🤔dooyou seadoo😆</thead>
+<tr><td>
+<img src="000.images/IMG_8355.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/IMG_8356.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/IMG_8357.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/IMG_8358.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/IMG_8359.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/IMG_8360.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/IMG_8361.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/IMG_8362.jpeg" alt="image"/>
+</td>
+</tr>
+</table>
+
+
