@@ -97,7 +97,7 @@ PLZ: 70200_
 </table>
 
 <table>
-    <thead>brand of others , just an audi </thead>
+    <thead>🤔dooyou seadoo😆</thead>
 <tr><td>
 <img src="000.images/IMG_8355.jpeg" alt="image"/>
 </td><td>
