@@ -37,89 +37,10 @@ PLZ: 70200_
     <tfood>    </tfood>
 </table>
 
-<table>
-    <thead>brand of others , just an audi </thead>
-<tr><td>
-<img src="000.images/IMG_8309.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8310.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8311.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8312.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8313.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8314.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8315.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8316.jpeg" alt="image"/>
-</td>
-</tr><tr>  
-<td>
-<img src="000.images/IMG_8317.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8318.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8319.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8320.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8321.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8322.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8323.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8324.jpeg" alt="image"/>
-</td>
-</tr><tr>  
-<td>
-<img src="000.images/IMG_8325.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8326.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8327.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8328.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8329.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8330.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8331.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8332.jpeg" alt="image"/>
-</td>
-</tr>
-    <tfood> . . . C r y me a r i v e r  & doyoudoo just seadoo </tfood>
-</table>
+* [DAY](./README.day.md)
+* [NIGHT](./README.night.md)
 
-<table>
-    <thead>🤔dooyou seadoo😆</thead>
-<tr><td>
-<img src="000.images/IMG_8355.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8356.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8357.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8358.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8359.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8360.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8361.jpeg" alt="image"/>
-</td><td>
-<img src="000.images/IMG_8362.jpeg" alt="image"/>
-</td>
-</tr>
-</table>
-
-
-
+<hr/>
 
 ## Dec 2026
 
@@ -138,7 +59,7 @@ Su Mo Tu We Th Fr Sa   .
  * Dec
    * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14 13
    *
-* 12.Dez
+* 12.Dez 2026
 * * _“wir sind Papst“_, o.s.ä .. sind wieder wer, gute alte Zeiten (🙃)
 
 <table>
@@ -174,7 +95,7 @@ Su Mo Tu We Th Fr Sa   .
 </table>
 
  
- *11 10
+ * 11 10
 
 
 * 09.Dez 2026
@@ -207,7 +128,7 @@ Su Mo Tu We Th Fr Sa   .
 * 07.Dez 2026
   * traumhaft, übertrifft alles : back-in-D‘r
 
-* 06.Dez 2026 .. 05
+* 06.Dez 2026
   * Picturegraf on.the.way
  
     
@@ -311,7 +232,8 @@ Su Mo Tu We Th Fr Sa   .
 </tr>                                                                    
 </table>
 
-    
+* 05
+
 * 04 Dez 2026
 <table><tr width="100%">
   <td>
@@ -394,24 +316,21 @@ Su Mo Tu We Th Fr Sa  .
   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16
   * days left
     
-### 15.Sep
-
-
-* Infotainment: was err nicht weiss irr mir sagt
+- 15.Sep
+  * Infotainment: was err nicht weiss irr mir sagt
  On a night like this,... (not my foto) ...
-* Calender:  Your not property signed.in.                         (halbschwanger!)
-* SturrgarterBersucher&Verlaufer-wegfrager&geldautomat
-    kÕ - kommt von kõnnen - stgt könnixstrasse ! Dusel-im-dorf
+  * Calender:  Your not property signed.in.                         (halbschwanger!)
+  * SturrgarterBersucher&Verlaufer-wegfrager&geldautomat
+    Kö - kommt von kõnnen - stgt könnixstrasse ! Dusel-im-dorf
 
-### 14.Sep 
-
-* 1 putano on batt 
-* 2Daimler putanas die Kahn von d. Karre nicht trennen koennen,, odmA
+* 14.Sep 
+  * 1 putano on batt 
+  * 2Daimler putanas die Kahn von d. Karre nicht trennen koennen,, odmA
 RTL von der..F1 
 
-### 13.Sep So 
-*Matin: What's gone over night .. s illy
-
+* 13.Sep So 
+  * Matin: What's gone over night .. s illy
+<code>
    Mailgooglecom :   
    Webpage not available
                                            
@@ -420,101 +339,101 @@ RTL von der..F1
    Check the address
                      
    TRY AGAIN
-
-* Daimlerfahrer in falschen Vorfuehrwagen, DUCATI zum lust verloren
+</code>
+  * Daimlerfahrer in falschen Vorfuehrwagen, DUCATI zum lust verloren
 Profi-fortgrafen-vorfuehr-amateure-nie-wieder-besser-nicht-mehr-cam @Apple.foto.xx ::## Por no gucker lieben videos
 Bewegtbilder?: ... porNo. leibhabereien !
 
-### 12.Sep
-* 2 wochen ohne bezahlung !
+* 12.Sep
+  * 2 wochen ohne bezahlung !
 
-### 11.Sep  Es brachte der gestrige Tag:
-* local painter & artist: (me dit)
-  * a) Schwer zu ertragen das gesindel in den strassen, sagte der maler
+* 11.Sep  Es brachte der gestrige Tag:
+  * local painter & artist: (me dit)
+    * a) Schwer zu ertragen das gesindel in den strassen, sagte der maler
 
-  * b) Nur gesindel in den strassen ich kann das nicht mehr ertragen .. ich bin nach ST gekommen weil...
+    * b) Nur gesindel in den strassen ich kann das nicht mehr ertragen .. ich bin nach ST gekommen weil...
 
-* remark : What's gone over night .. s illy
+    * remark : What's gone over night .. s illy
 
-### 12.Sep
-* Night:  - if Jenner & KISS  -- wood  yo? .. wood war stone(s/d)
+* 12.Sep
+  * Night:  - if Jenner & KISS  -- wood  yo? .. wood war stone(s/d)
 Nur Queen wanted last night b4 / 5yrs younger said Angus
-* Day:     - lass kommen : said the bitch 
+  * Day:     - lass kommen : said the bitch 
  :: B -schiSS-inN? Wenn's ubers Ural nicht geht -  word ist auch so (bildet)
 What you f web you b shit ? 
 YT: Coconut rootz // .. https://m.youtube.com/watch?v=ImXSLGbJPeM
  :: Beck R. Stellte in munchen Erna's koffer ab
 
-### 11.Sep
-* Ist heute den gamzen tg
+* 11.Sep
+  * Ist heute den gamzen tg
 
-### 10.Sep
-* Night:  -  naechte wie dt fernsehen, zum vergeseen
-* Day:     -  no cc 4 - im no play store - lifeTIme& warran-TItion von Sport war
+* 10.Sep
+  * Night:  -  naechte wie dt fernsehen, zum vergeseen
+  * Day:     -  no cc 4 - im no play store - lifeTIme& warran-TItion von Sport war
 
-* Amalfi ist Ferrari
+  * Amalfi ist Ferrari
 
-* Wo abends noch Frisch gegossen
+  * Wo abends noch Frisch gegossen
 Wo die sekretaratIn rundfraegt wer das urinalzum schuesselerfolg benotigt ist ist ist ist es sturrr  - scatman S.
 
-* nur FORD, Weiss autos richtig zu beschriften
+  * nur FORD, Weiss autos richtig zu beschriften
 als Taunus noch beliebt und Capri: Definition von Sport war
 'Kos-is-worth' it titelte
 
-* * ( Amalfi ist era-ri )
+  * * ( Amalfi ist era-ri )
 
-### 09.Sep slightly rain expected
-* Liebesbande mit Ortskenntnis, liebt was ich Liebe, 
+* 09.Sep slightly rain expected
+  * Liebesbande mit Ortskenntnis, liebt was ich Liebe, 
  STIHL twas nicht ...
-* Night:  -2knifes 15₹, don't know the girl to buy from, room/booking
-* Day:     -tonnenweise!
-....
+  * Night:  -2knifes 15₹, don't know the girl to buy from, room/booking
+  * Day:     -tonnenweise!
+  ....
 
-### 08.Sep
-* Night:  - Penns!ero:  RS gehaltvoll S/M ..
-* Day:     - later Bora um nicht rum  hippie ay
+* 08.Sep
+  * Night:  - Penns!ero:  RS gehaltvoll S/M ..
+  * Day:     - later Bora um nicht rum  hippie ay
    Sollte money-for-wallpaper !
 
-### 07.Sep
-* Night:  - again .. von G-Sindelfingen & piss walis(e) notebook
-* Day:     - Play Store : timed out (g-launcher) .. duck: address not found
+* 07.Sep
+  * Night:  - again .. von G-Sindelfingen & piss walis(e) notebook
+  * Day:     - Play Store : timed out (g-launcher) .. duck: address not found
  Problems ... Android .. not working .. quickstep ... Gps test ..
 
-### 06.Sep ====== ========= ========= ========= ========= ======== So
-* Late night show-up zedes
-* Night:  - remarkably none/b
-* Day:     -
+* 06.Sep ====== ========= ========= ========= ========= ======== So
+  * Late night show-up zedes
+  * Night:  - remarkably none/b
+  * Day:     -
 
-### 05.Sep Sa 
-* So wa swie ihr himmelreich komme
+* 05.Sep Sa 
+  * So wa swie ihr himmelreich komme
 (IBM) und dann sowas wie doch Night:  -
-Day:     -nicht so Ganz, job etc .. Kohn war UBM
+  * Day:     -nicht so Ganz, job etc .. Kohn war UBM
 Download failed update failed
 N1 stop requested@ Hermes/pre ... Irre waffen gegen sie richtten
--Droid: your apps are up to date ! 1st time
+- Droid: your apps are up to date ! 1st time
 
-### 04.Sep
-* Schwaben = as hole("worldwide") .. // mucro battle shups
-* they = new Me("municipal")
-* Guardian.values("Jardin")
+* 04.Sep
+  * Schwaben = as hole("worldwide") .. // mucro battle shups
+  * they = new Me("municipal")
+  * Guardian.values("Jardin")
 -
 Web so fix wie daimlix
 
 
-### 03.Sep
-* Night: "Soll ich deine whg verkaufen, dann hast du Geld": on a tombstone 
- .
-* Google running out of maps
-  * Schwabengott klettpassage
-* Day: that's why !
+* 03.Sep
+  * Night: "Soll ich deine whg verkaufen, dann hast du Geld": on a tombstone 
+  .
+  * Google running out of maps
+    * Schwabengott klettpassage
+  * Day: that's why !
 
-### 02.Sep Di
-* Fusseegmaehen statt intelligenztest, Putin statt Merkel - kleines maedchen
+* 02.Sep Di
+  * Fusseegmaehen statt intelligenztest, Putin statt Merkel - kleines maedchen
 Fuhrer mit selbstmord,feigheit vor Dem feinde & verbrannt !
 So sehn ... aus
-* Day: FLASCHEN !!!
+  * Day: FLASCHEN !!!
 
-### 01.Sep 
+* 01.Sep 
 
 * ====== ========= ========= ========= ========= ========= 
 
@@ -522,7 +441,7 @@ Und ich erSchraK :" schwaebischer parkplatz?"
 Parken wie die Weltmeister!
 Kam mir vor wie schwaebische parken , >> :" privat far I Daimler"
 
-### Sep/>
+* Sep/>
 
 ## Aug 2026
 
@@ -541,41 +460,41 @@ Su Mo Tu We Th Fr Sa  .
   * .
   * days left
     
-### 31.Aug
-* Dubai schwimmhalle und senatorenschwimmen
+* 31.Aug
+  * Dubai schwimmhalle und senatorenschwimmen
 
-### 30.Aug
-* / Daimler NAZISchwaben gezwungenermassen
--
+* 30.Aug
+  * / Daimler NAZISchwaben gezwungenermassen
+  -
 * * 2 downloads auf Android anschliessend verschwunden, kali & bergbau
 >> "Es sah aus wie Daimlers arbeitsplatz" 
 ...    Schwaben lieben & Mull /
 
-### 29.Aug Sa
-* Wem mengele nachts erscheint: warum fahren sie keinen Mercedes - wegen Daimlers mengeleliste +
+* 29.Aug Sa
+  * Wem mengele nachts erscheint: warum fahren sie keinen Mercedes - wegen Daimlers mengeleliste +
 Jack & rust'le , jack & p/ytong , jack& kot.lin , jack++, jack'o-sufft
 Jack&Download, Jack&Android, Jack&PC F!TNESSsaufen! 
 
-### 28.Aug 
+* 28.Aug 
 
-27 26 25 24
-3x Regen  .. 00:00 .. 3:00 5:00  shuts zum trauenmen 
+* 27 26 25 24
+* 3x Regen  .. 00:00 .. 3:00 5:00  shuts zum trauenmen 
 
-### 23.Aug
+* 23.Aug
 
-0711Musik :: 101.3 102.3 103.2 107.7 was ausserirdische schon immer wissen wollten 
+  * 0711Musik :: 101.3 102.3 103.2 107.7 was ausserirdische schon immer wissen wollten 
 
-### 22.Aug Sa
-Night:  0815 I'm Naechten nichts Neues ,,Python&Jack, Daniels . fuckIT.
+* 22.Aug Sa
+  * Night:  0815 I'm Naechten nichts Neues ,,Python&Jack, Daniels . fuckIT.
   Futsal ohne Halle leipyig, Mist auf dem kein Hahn kræht
-Day: by day by day : Hooters
+  * Day: by day by day : Hooters
 
-### 21.Aug
-STYLO disparu/ghosted 
+* 21.Aug
+  * STYLO disparu/ghosted 
 chic-à-go'er ::  pret a porter 
 
-### 20.Aug
-Schwaben brauchen fuehrung : "für uns"
+* 20.Aug
+  * Schwaben brauchen fuehrung : "für uns"
 Disconnected from Stuttgart  // apps replaced by honezPods
 Stuttgart tiktokt anders - KFS
 Bistrot du port ..170-190m. .. tp caisses // someone asked me yday 
@@ -585,17 +504,17 @@ Bistrot du port ..170-190m. .. tp caisses // someone asked me yday
 CHARGE NO. :MO'7X567 - doof geograft 
  ..SGarter  personalfragen
 
-### 19.Aug
+* 19.Aug
 
- 17 16 15 14 13 12 11 10 9. 8. 7. 6. 5. 4. 3. 2. 1
+* 17 16 15 14 13 12 11 10 9. 8. 7. 6. 5. 4. 3. 2. 1
 *  no further recordings or notes 
 
-### 05.Aug
+* 05.Aug
 
 * Quai Epi: Android.Reelme 
 
 
-### Aug/>
+* Aug/>
 
 <hr/> 
 
