@@ -12,7 +12,7 @@ Staat: Baden-Württemberg
 Postleitzahl: 70435
 Land: Deutschland_
 
-### .. Leben mit Schwaben ist Blue Screen Life und Nokia White Screen 
+### . Leben mit Schwaben ist Blue Screen Life und Nokia White Screen 
 
 <code>
 </code>
@@ -269,10 +269,11 @@ Su Mo Tu We Th Fr Sa   .
   </td> </tr>
 </table>  
 
- * Dec
-   * 03 02 01
-   * _not recorded_
-     
+
+* 03 02 01
+  * _not recorded_
+
+* Dez/>
 
 ## Nov 2026
 
@@ -308,15 +309,14 @@ Su Mo Tu We Th Fr Sa  .
    * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14  13 12 11 10 09 08 
    * days left
      
-### 07.Okt  
-
-* Night:  - (seit Tagen/naechten) Schwab. Nachtprogram, wer die Guten sind und die anderen  ...               Wir kaufen bei & gehen zu
-* Tage nicht besser: bekannte 3 automarken von Automob.fD, und Schwab. Begleitvolk .. wir Arbeitsplatz
-* Nazare gestorben, kenn meinte Orte
+* 07.Okt  
+  * Night:  - (seit Tagen/naechten) Schwab. Nachtprogram, wer die Guten sind und die anderen  ...               Wir kaufen bei & gehen zu
+  * Tage nicht besser: bekannte 3 automarken von Automob.fD, und Schwab. Begleitvolk .. wir Arbeitsplatz
+  * Nazare gestorben, kenn meinte Orte
 
 * 06 05 04 03 02 01
 
-### Okt/>
+* Okt/>
 
 
 ## Sep 2026
