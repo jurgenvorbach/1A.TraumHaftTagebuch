@@ -538,7 +538,7 @@ CHARGE NO. :MO'7X567 - doof geograft
 
 <table><tr width="100%">
   <td>
-   <img alt="" src="../1.curriculum.vitae/000.images/it/IMG_6982.jpeg" />
+   <img alt="" src="../.vitae/000.images/it/IMG_6982.jpeg" />
   </td> <td>
    <img alt="" src="../1.curriculum.vitae/000.images/it/IMG_6983.jpeg" />
   </td> <td>
@@ -546,17 +546,50 @@ CHARGE NO. :MO'7X567 - doof geograft
   </td> <td>
    <img alt="" src="../1.curriculum.vitae/000.images/it/IMG_6985.jpeg" />
   </td> <td> 
-   <img alt="Monaco" src="../1.curriculum.vitae/000.images/it/IMG_6986.jpeg" />
+   <img alt="" src="../1.curriculum.vitae/000.images/it/IMG_6986.jpeg" />
   </td> </tr>
  
 </table>  
 
 # 2025
 
+<table>
+    <thead>2024</thead>
+<tr><td>
+<img height=20% src="000.images/IMG_8418.jpeg" alt="image"/>
+</td></tr></table>
+
 # 2024
 
+<table>
+    <thead>2025</thead>
+<tr><td>
+<img height=20% src="000.images/IMG_8419.jpeg" alt="image"/>
+</td></tr></table>
+
 # 2023
+
+<table>
+    <thead>2023</thead>
+<tr><td>
+<img height=20% src="000.images/IMG_8420.jpeg" alt="image"/>
+</td></tr></table>
+
 * plage canoubier 26.3.
+
+# 2022
+<table>
+    <thead>2022</thead>
+<tr><td>
+<img height=20% src="000.images/IMG_8421.jpeg" alt="image"/>
+</td></tr></table>
+
+# 2021
+<table>
+    <thead>2021</thead>
+<tr><td>
+<img height=20% src="000.images/IMG_8422.jpeg" alt="image"/>
+</td></tr></table>
 
 # early days 
 
