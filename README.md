@@ -56,6 +56,12 @@ Land: Deutschland_
 
 ## Dec 2026
 
+<table>
+    <thead>2026</thead>
+<tr><td>
+<img height=60% src="000.images/IMG_8427.jpeg" alt="image"/>
+</td></tr></table>
+
 <code>
     December 2026      .
 Su Mo Tu We Th Fr Sa   .
