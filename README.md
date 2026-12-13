@@ -59,8 +59,14 @@ Su Mo Tu We Th Fr Sa   .
 * 🤔locked into WiFi, but no connection to GitHub 🤥
 
  * Dec
-   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14 13
-   *
+   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14
+
+
+* 13.Dez 2026
+   * Spiegel informiert
+
+<table><tr></tr></table>
+
 * 12.Dez 2026
 * * _“wir sind Papst“_, o.s.ä .. sind wieder wer, gute alte Zeiten (🙃)
 
