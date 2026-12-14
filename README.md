@@ -84,23 +84,23 @@ Su Mo Tu We Th Fr Sa   .
 
 <table><thead> youtupische Zwischenergebnisse </thead>
 <tr><td>
-<img src="000.images/2026Dez14/IMG_8600.jpeg" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8600.png" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8601.jpeg" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8601.png" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8602.jpeg" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8602.png" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8603.jpeg" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8603.png" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8604.jpeg" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8604.png" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8605.jpeg" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8605.png" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8606.jpeg" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8606.png" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8607.jpeg" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8607.png" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8608.jpeg" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8608.png" alt="image"/>
 </td>
 </tr></table>
   
