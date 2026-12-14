@@ -80,6 +80,30 @@ Su Mo Tu We Th Fr Sa   .
 
 
 * 14.Dez 2026
+  * YouTube Suche vs zwischen-Ergebnisse
+
+<table><thead> youtupische Zwischenergebnisse </thead>
+<tr><td>
+<img src="000.images/2026Dez14/IMG_8600.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/2026Dez14/IMG_8601.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/2026Dez14/IMG_8602.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/2026Dez14/IMG_8603.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/2026Dez14/IMG_8604.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/2026Dez14/IMG_8605.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/2026Dez14/IMG_8606.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/2026Dez14/IMG_8607.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/2026Dez14/IMG_8608.jpeg" alt="image"/>
+</td>
+</tr></table>
+  
   * Spiegel.DE : (wir kooperieren , was der Grossvater noch wusste)
 <table><thead> black eyed peas - shut up .. Eminem - mocking </thead>
 <tr><td>
