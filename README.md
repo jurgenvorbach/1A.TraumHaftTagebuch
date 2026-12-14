@@ -83,67 +83,67 @@ Su Mo Tu We Th Fr Sa   .
   * Spiegel informiert et. Internet 
 <table><thead> black eyed peas - shut up .. Eminem - mocking </thead>
 <tr><td>
-<img src="000.images/2026Dez14/IMG_8518.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8518.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8219.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8219.joeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8220.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8220.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8221.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8221.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8222.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8222.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8223.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8223.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8224.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8224.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8225.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8225.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8226.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8226.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8227.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8227.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8230.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8230.jpeg" alt="image"/>
 </td>
 </tr><tr>
 <td>
-<img src="000.images/2026Dez14/IMG_8228.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8228.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8229.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8229.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8231.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8231.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8232.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8232.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8233.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8233.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8234.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8234.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8235.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8235.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8236.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8236.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8237.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8237.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8238.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8238.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8239.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8239.jpeg" alt="image"/>
 </td>
 </tr><tr>
 <td>
-<img src="000.images/2026Dez14/IMG_8240.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8240.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8241.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8241.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8242.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8242.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8243.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8243.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8244.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8244.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8245.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8245.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8246.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8246.jpeg" alt="image"/>
 </td>
 
 
