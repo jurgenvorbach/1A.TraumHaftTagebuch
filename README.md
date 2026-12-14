@@ -83,13 +83,13 @@ Su Mo Tu We Th Fr Sa   .
   * Spiegel informiert et. Internet 
 <table><thead> black eyed peas - shut up .. Eminem - mocking </thead>
 <tr><td>
-<img src="000.images/IMG_8518.jpeg“ alt="image"/>
+<img src="000.images/2026Dez14/IMG_8518.png“ alt="image"/>
 </td><td>
-<img src="000.images/IMG_8219.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8219.png" alt="image"/>
 </td><td>
-<img src="000.images/IMG_8220.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8220.png" alt="image"/>
 </td><td>
-<img src="000.images/IMG_8221.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8221.png" alt="image"/>
 </td><td>
 <img src="000.images/2026Dez14/IMG_8222.png" alt="image"/>
 </td><td>
@@ -109,25 +109,25 @@ Su Mo Tu We Th Fr Sa   .
 <td>
 <img src="000.images/2026Dez14/IMG_8228.png" alt="image"/>
 </td><td>
-<img src="000.images/IMG_8229.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8229.png" alt="image"/>
 </td><td>
-<img src="000.images/IMG_8231.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8231.png" alt="image"/>
 </td><td>
-<img src="000.images/IMG_8232.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8232.png" alt="image"/>
 </td><td>
-<img src="000.images/IMG_8233.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8233.png" alt="image"/>
 </td><td>
-<img src="000.images/IMG_8234.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8234.png" alt="image"/>
 </td><td>
-<img src="000.images/IMG_8235.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8235.png" alt="image"/>
 </td><td>
-<img src="000.images/IMG_8236.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8236.png" alt="image"/>
 </td><td>
-<img src="000.images/IMG_8237.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8237.png" alt="image"/>
 </td><td>
-<img src="000.images/IMG_8238.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8238.png" alt="image"/>
 </td><td>
-<img src="000.images/IMG_8239.png" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8239.png" alt="image"/>
 </td>
 
 
