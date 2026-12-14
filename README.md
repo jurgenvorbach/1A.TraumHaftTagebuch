@@ -83,7 +83,7 @@ Su Mo Tu We Th Fr Sa   .
   * Spiegel informiert et. Internet 
 <table><thead> black eyed peas - shut up .. Eminem - mocking </thead>
 <tr><td>
-<img src="000.images/2026Dez14/IMG_8518.png“ alt="image"/>
+<img src="000.images/2026Dez14/IMG_8518.png" alt="image"/>
 </td><td>
 <img src="000.images/2026Dez14/IMG_8219.png" alt="image"/>
 </td><td>
@@ -129,7 +129,6 @@ Su Mo Tu We Th Fr Sa   .
 </td><td>
 <img src="000.images/2026Dez14/IMG_8239.png" alt="image"/>
 </td>
-
 </tr><tr>
 <td>
 <img src="000.images/2026Dez14/IMG_8240.png" alt="image"/>
