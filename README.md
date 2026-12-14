@@ -59,7 +59,7 @@ Land: Deutschland_
 <table>
     <thead>2026</thead>
 <tr><td>
-<img height=60% src="000.images/IMG_8427.jpeg" alt="image"/>
+<img height=20% src="000.images/IMG_8427.jpeg" alt="image"/>
 </td></tr></table>
 
 <code>
@@ -75,18 +75,25 @@ Su Mo Tu We Th Fr Sa   .
 * 🤔locked into WiFi, but no connection to GitHub 🤥
 
  * Dec
-   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15 14
+   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15
+   *
 
+
+* 14.Dez 2026
+  * Spiegel informiert et. Internet 
+<table><thead> black eyed peas - shut up .. Eminem - mocking </thead><tr></tr></table>
 
 * 13.Dez 2026
-   * Spiegel informiert
 
-<table><tr></tr></table>
+<table>
+    <thead> Spiegel.de informiert/ keep up with your family </thead>
+    <tr></tr></table>
 
 * 12.Dez 2026
 * * _“wir sind Papst“_, o.s.ä .. sind wieder wer, gute alte Zeiten (🙃)
 
-<table>
+<table> 
+    <thead> wir sind Papst“_, o.s.ä .. sind wieder wer, gute alte Zeiten (🙃) </thead>
 <tr>
 <td>
 <img src="000.images/2026Dez12/IMG_8212.webp" alt="image"/>
