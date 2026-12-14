@@ -85,7 +85,7 @@ Su Mo Tu We Th Fr Sa   .
 <tr><td>
 <img src="000.images/2026Dez14/IMG_8518.jpeg" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8219.joeg" alt="image"/>
+<img src="000.images/2026Dez14/IMG_8219.jpeg" alt="image"/>
 </td><td>
 <img src="000.images/2026Dez14/IMG_8220.jpeg" alt="image"/>
 </td><td>
