@@ -75,8 +75,18 @@ Su Mo Tu We Th Fr Sa   .
 * 🤔locked into WiFi, but no connection to GitHub 🤥
 
  * Dec
-   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16 15
+   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16
    *
+* 15.Dez 2026
+
+<table><thead>  </thead>
+<tr><td>
+<img src="000.images/2026Dez15/IMG_8636.jpeg" alt="image"/>
+</td><td width=„80%”>
+<img src="000.images/2026Dez15/IMG_8637.jpeg" alt="image"/>
+</td><td>
+<img src="000.images/2026Dez15/IMG_8638.jpeg" alt="image"/>
+</td></tr></table>
 
 
 * 14.Dez 2026
