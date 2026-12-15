@@ -145,9 +145,9 @@ Su Mo Tu We Th Fr Sa   .
 </td><td>
 <img src="000.images/2026Dez14/IMG_8529.png" alt="image"/>
 </td><td>
-<img src="000.images/2026Dez14/IMG_8531.png" alt="image"/>
-</td><td>
 <img src="000.images/2026Dez14/IMG_8532.png" alt="image"/>
+</td><td>
+<img src="000.images/2026Dez14/IMG_8531.png" alt="image"/>
 </td><td>
 <img src="000.images/2026Dez14/IMG_8533.png" alt="image"/
 </td><td>
