@@ -176,6 +176,10 @@ newspapers.. investing in low cost advertising
 *  * Um Schlimmeres zu verhindern, griff mindestens ein Polizist zu seiner Dienstwaffe und feuerte mehrfach auf das herannahende Fahrzeug. Einsatzkräfte der Spurensicherung dokumentierten später insgesamt elf Einschusslöcher in der Windschutzscheibe direkt auf Höhe des Fahrersitzes. Zudem wurde die Seitenscheibe des Audi durch weitere Projektile zerstört.
  .. Der Fahrer überlebte die Schüsse nicht und verstarb noch am Einsatzort. Die beteiligten Polizisten blieben nach aktuellem Stand unverletzt.
 
+*  * _In Chats von ChatGPT kann künftig Werbung auftauchen. Das hat die Betreiberfirma OpenAI in San Francisco angekündigt. Die KI-Firma sucht schon länger nach Möglichkeiten, mit ihrem Chatbot Geld zu verdienen. Von Nils Dampz.
+Nils Dampz (Von Nils Dampz, ARD Los Angeles)
+In Chats von ChatGPT kann künftig Werbung auftauchen. Das hat die Betreiberfirma OpenAI in San Francisco angekündigt. Die KI-Firma sucht schon länger nach Möglichkeiten, mit ihrem Chatbot Geld zu verdienen.Laut OpenAI soll Werbung demnächst testweise in den Chats der ChatGPT-Nutzer erscheinen. Anzeigen sollen zunächst nur erwachsene User in den USA zu sehen bekommen - und zwar in der kostenlosen Variante und dem neuen Abo, ChatGPT Go.Die Tarife Plus, für 23 Euro im Monat, und die teureren Abos sollen auch künftig werbefrei bleiben. Wann Anzeigen auch in Deutschland ausgespielt werden, ist noch nicht bekannt._
+
 
 * 15.Dez 2026
 
