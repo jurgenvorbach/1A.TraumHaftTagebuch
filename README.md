@@ -14,6 +14,8 @@ Land: Deutschland_
 
 ### . Leben mit Schwaben ist Blue Screen Life und Nokia White Screen 
 
+. Schwäbisch (Klaus-Dieter Schmid):
+_Mr schreibt's Johr 50 v. Chr. 'S ganze Ländle isch von de Römer bsetzt... 'S ganze Ländle? Ha noe! En kloener Flecka, en dem laudr Dickschädel wohnat, hört [or: hert] et uf, dene Reigschmeckte Mores zom lehra. Ond se hend koe leichts Leba, dia Legionär, wo en de befeschtigte Lager Babaorum, Aquarium, Laudanum ond Kleinbonum hockat..._
 <code>
 </code>
 
