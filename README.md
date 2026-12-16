@@ -75,8 +75,98 @@ Su Mo Tu We Th Fr Sa   .
 * 🤔locked into WiFi, but no connection to GitHub 🤥
 
  * Dec
-   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18 17 16
-   *
+   * 31 30 29 28 27 So 26 25 24 23 22 21 20 So 19 18
+   *17
+
+* 16.Dez 2026
+
+<table border="0">
+<thead>
+promises on the web vs reality , when low performance locks you out 
+</thead>
+<tr><td>
+<img src="000.images/2026Dez16/IMG_8652.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8653.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8651.PNG" alt="">
+</td></tr></table>
+
+<table border="0">
+<thead>
+youtupische zwischenergebnisse
+</thead>
+<tr><td>
+<img src="000.images/2026Dez16/IMG_8654.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8655.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8656.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8657.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8658.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8659.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8660.PNG" alt="">
+</td></tr></table>
+
+
+<table border="0">
+<thead>
+mewspapers.. investing in low cost advertising
+</thead>
+<tr><td>
+<img src="000.images/2026Dez16/IMG_8666.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8667.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8668.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8669.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8670.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8671.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8672.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8673.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8674.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8675.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8676.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8677.PNG" alt="">
+</td>
+</tr><tr>
+<td>
+<img src="000.images/2026Dez16/IMG_8678.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8679.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8680.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8681.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8682.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8683.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8684.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8685.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8686.PNG" alt="">
+</td><td>
+<img src="000.images/2026Dez16/IMG_8687.PNG" alt="">
+</td>
+<td></td><td></td>
+</tr></table>
+
 * 15.Dez 2026
 
 <table><thead>  </thead>
