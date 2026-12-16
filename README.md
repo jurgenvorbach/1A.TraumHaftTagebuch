@@ -117,7 +117,7 @@ youtupische zwischenergebnisse
 
 <table border="0">
 <thead>
-mewspapers.. investing in low cost advertising
+newspapers.. investing in low cost advertising
 </thead>
 <tr><td>
 <img src="000.images/2026Dez16/IMG_8666.PNG" alt="">
@@ -168,6 +168,14 @@ mewspapers.. investing in low cost advertising
 </td>
 <td></td><td></td>
 </tr></table>
+
+*  * Stuttgarter Polizei, Zurückhaltung, Ausweichen und Ehrlichkeit sind Pflicht 
+*  * Die Polizisten wollten den Fahrer am Dienstagabend auf dem Parkplatz einer Sparkassen-Filiale kontrollieren, wie ein Polizeisprecher erklärte. Der Mann soll ein anderes Auto in der vorigen Woche angefahren haben und weggefahren sein. Die Betroffene habe das Auto in dem Hinterhof wiedererkannt.
+ .. Unmittelbar nach Beginn der Kontrolle eskalierte die Situation. Wie der Polizeisprecher gegenüber „Bild“ bestätigte, startete der Mann unvermittelt den Motor und beschleunigte seinen Wagen frontal auf die Beamten zu.
+
+*  * Um Schlimmeres zu verhindern, griff mindestens ein Polizist zu seiner Dienstwaffe und feuerte mehrfach auf das herannahende Fahrzeug. Einsatzkräfte der Spurensicherung dokumentierten später insgesamt elf Einschusslöcher in der Windschutzscheibe direkt auf Höhe des Fahrersitzes. Zudem wurde die Seitenscheibe des Audi durch weitere Projektile zerstört.
+ .. Der Fahrer überlebte die Schüsse nicht und verstarb noch am Einsatzort. Die beteiligten Polizisten blieben nach aktuellem Stand unverletzt.
+
 
 * 15.Dez 2026
 
