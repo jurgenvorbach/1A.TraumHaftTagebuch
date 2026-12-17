@@ -182,7 +182,8 @@ done
 </tr></table>
 
 *  * Stuttgarter Polizei, Zurückhaltung, Ausweichen und Ehrlichkeit sind Pflicht 
-*  *  * [polizisten](https://m.youtube.com/watch?v=HjNXoG3_53Y&list=RDHjNXoG3_53Y&start_radio=1&pp=ygUVZXh0cmFicmVpdCBwb2xpemlzdGVuoAcB)
+*  *  * [polizisten](https://m.youtube.com/watch?v=HjNXoG3_53Y)
+      * [/rote Rosen](https://m.youtube.com/watch?v=17_MKvJ4u24)
 
 *  * Die Polizisten wollten den Fahrer am Dienstagabend auf dem Parkplatz einer Sparkassen-Filiale kontrollieren, wie ein Polizeisprecher erklärte. Der Mann soll ein anderes Auto in der vorigen Woche angefahren haben und weggefahren sein. Die Betroffene habe das Auto in dem Hinterhof wiedererkannt.
  .. Unmittelbar nach Beginn der Kontrolle eskalierte die Situation. Wie der Polizeisprecher gegenüber „Bild“ bestätigte, startete der Mann unvermittelt den Motor und beschleunigte seinen Wagen frontal auf die Beamten zu.
@@ -193,30 +194,31 @@ done
 
 <table border="0"><thead></thead>
 <tr><td>
-<img src="000.images/2016Dez14/IMG_8691.png" alt="">
+<img src="000.images/2026Dez16/IMG_8691.png" alt="">
 </td><td>
-<img src="000.images/2016Dez14/IMG_8692.png" alt="">
+<img src="000.images/2026Dez16/IMG_8692.png" alt="">
 </td><td>
-<img src="000.images/2016Dez14/IMG_8693.png" alt="">
+<img src="000.images/2026Dez16/IMG_8693.png" alt="">
 </td><td>
-<img src="000.images/2016Dez14/IMG_8694.png" alt="">
+<img src="000.images/2026Dez16/IMG_8694.png" alt="">
 </td><td>
-<img src="000.images/2016Dez14/IMG_8695.png" alt="">
+<img src="000.images/2026Dez16/IMG_8695.png" alt="">
 </td><td>
-<img src="000.images/2016Dez14/IMG_8696.png" alt="">
+<img src="000.images/2026Dez16/IMG_8696.png" alt="">
 </td><td>
-<img src="000.images/2016Dez14/IMG_8697.png" alt="">
+<img src="000.images/2026Dez16/IMG_8697.png" alt="">
 </td><td>
-<img src="000.images/2016Dez14/IMG_8698.png" alt="">
+<img src="000.images/2026Dez16/IMG_8698.png" alt="">
 </td><td>
-<img src="000.images/2016Dez14/IMG_8699.png" alt="">
+<img src="000.images/2026Dez16/IMG_8699.png" alt="">
 </td><td>
-<img src="000.images/2016Dez14/IMG_8700.png" alt="">
+<img src="000.images/2026Dez16/IMG_8700.png" alt="">
 </td><td>
-<img src="000.images/2016Dez14/IMG_8701.png" alt="">
+<img src="000.images/2026Dez16/IMG_8701.png" alt="">
 </td><td>
-<img src="000.images/2016Dez14/IMG_8702.png" alt="">
+<img src="000.images/2026Dez16/IMG_8702.png" alt="">
 </td></tr></table>
+
 
 
 
