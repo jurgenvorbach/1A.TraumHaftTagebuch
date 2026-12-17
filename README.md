@@ -94,6 +94,11 @@ promises on the web vs reality , when low performance locks you out
 <img src="000.images/2026Dez16/IMG_8651.PNG" alt="">
 </td></tr></table>
 
+*  * _In Chats von ChatGPT kann künftig Werbung auftauchen. Das hat die Betreiberfirma OpenAI in San Francisco angekündigt. Die KI-Firma sucht schon länger nach Möglichkeiten, mit ihrem Chatbot Geld zu verdienen. Von Nils Dampz.
+Nils Dampz (Von Nils Dampz, ARD Los Angeles)
+In Chats von ChatGPT kann künftig Werbung auftauchen. Das hat die Betreiberfirma OpenAI in San Francisco angekündigt. Die KI-Firma sucht schon länger nach Möglichkeiten, mit ihrem Chatbot Geld zu verdienen.Laut OpenAI soll Werbung demnächst testweise in den Chats der ChatGPT-Nutzer erscheinen. Anzeigen sollen zunächst nur erwachsene User in den USA zu sehen bekommen - und zwar in der kostenlosen Variante und dem neuen Abo, ChatGPT Go.Die Tarife Plus, für 23 Euro im Monat, und die teureren Abos sollen auch künftig werbefrei bleiben. Wann Anzeigen auch in Deutschland ausgespielt werden, ist noch nicht bekannt._
+
+
 <table border="0">
 <thead>
 youtupische zwischenergebnisse
@@ -118,6 +123,13 @@ youtupische zwischenergebnisse
 <table border="0">
 <thead>
 newspapers.. investing in low cost advertising
+
+<code>
+for ebbes in paper ads ; do
+    echo \”the cheaper the $ebbes\”
+done
+</code>
+
 </thead>
 <tr><td>
 <img src="000.images/2026Dez16/IMG_8666.PNG" alt="">
@@ -170,15 +182,42 @@ newspapers.. investing in low cost advertising
 </tr></table>
 
 *  * Stuttgarter Polizei, Zurückhaltung, Ausweichen und Ehrlichkeit sind Pflicht 
+*  *  * [polizisten](https://m.youtube.com/watch?v=HjNXoG3_53Y&list=RDHjNXoG3_53Y&start_radio=1&pp=ygUVZXh0cmFicmVpdCBwb2xpemlzdGVuoAcB)
+
 *  * Die Polizisten wollten den Fahrer am Dienstagabend auf dem Parkplatz einer Sparkassen-Filiale kontrollieren, wie ein Polizeisprecher erklärte. Der Mann soll ein anderes Auto in der vorigen Woche angefahren haben und weggefahren sein. Die Betroffene habe das Auto in dem Hinterhof wiedererkannt.
  .. Unmittelbar nach Beginn der Kontrolle eskalierte die Situation. Wie der Polizeisprecher gegenüber „Bild“ bestätigte, startete der Mann unvermittelt den Motor und beschleunigte seinen Wagen frontal auf die Beamten zu.
 
 *  * Um Schlimmeres zu verhindern, griff mindestens ein Polizist zu seiner Dienstwaffe und feuerte mehrfach auf das herannahende Fahrzeug. Einsatzkräfte der Spurensicherung dokumentierten später insgesamt elf Einschusslöcher in der Windschutzscheibe direkt auf Höhe des Fahrersitzes. Zudem wurde die Seitenscheibe des Audi durch weitere Projektile zerstört.
  .. Der Fahrer überlebte die Schüsse nicht und verstarb noch am Einsatzort. Die beteiligten Polizisten blieben nach aktuellem Stand unverletzt.
 
-*  * _In Chats von ChatGPT kann künftig Werbung auftauchen. Das hat die Betreiberfirma OpenAI in San Francisco angekündigt. Die KI-Firma sucht schon länger nach Möglichkeiten, mit ihrem Chatbot Geld zu verdienen. Von Nils Dampz.
-Nils Dampz (Von Nils Dampz, ARD Los Angeles)
-In Chats von ChatGPT kann künftig Werbung auftauchen. Das hat die Betreiberfirma OpenAI in San Francisco angekündigt. Die KI-Firma sucht schon länger nach Möglichkeiten, mit ihrem Chatbot Geld zu verdienen.Laut OpenAI soll Werbung demnächst testweise in den Chats der ChatGPT-Nutzer erscheinen. Anzeigen sollen zunächst nur erwachsene User in den USA zu sehen bekommen - und zwar in der kostenlosen Variante und dem neuen Abo, ChatGPT Go.Die Tarife Plus, für 23 Euro im Monat, und die teureren Abos sollen auch künftig werbefrei bleiben. Wann Anzeigen auch in Deutschland ausgespielt werden, ist noch nicht bekannt._
+
+<table border="0"><thead></thead>
+<tr><td>
+<img src="000.images/2016Dez14/IMG_8691.png" alt="">
+</td><td>
+<img src="000.images/2016Dez14/IMG_8692.png" alt="">
+</td><td>
+<img src="000.images/2016Dez14/IMG_8693.png" alt="">
+</td><td>
+<img src="000.images/2016Dez14/IMG_8694.png" alt="">
+</td><td>
+<img src="000.images/2016Dez14/IMG_8695.png" alt="">
+</td><td>
+<img src="000.images/2016Dez14/IMG_8696.png" alt="">
+</td><td>
+<img src="000.images/2016Dez14/IMG_8697.png" alt="">
+</td><td>
+<img src="000.images/2016Dez14/IMG_8698.png" alt="">
+</td><td>
+<img src="000.images/2016Dez14/IMG_8699.png" alt="">
+</td><td>
+<img src="000.images/2016Dez14/IMG_8700.png" alt="">
+</td><td>
+<img src="000.images/2016Dez14/IMG_8701.png" alt="">
+</td><td>
+<img src="000.images/2016Dez14/IMG_8702.png" alt="">
+</td></tr></table>
+
 
 
 * 15.Dez 2026
